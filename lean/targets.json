@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-232114-65CE-AmicablePairCountHasNearLinearLowerBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "5ec029524bcae891db8ff9fc1a764b7da6e65af1a819b752129296e3c8da7710",
+      "source": {
+        "revision": "b294bb654b4fd85a42a10a40945dfdfc6b3bd696",
+        "path": "README.md",
+        "sha256": "9c16f4c714f1dc03d01b85ca6d3287e80ecf05b9339bd43f7e4b25a982d17e20",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Page 297, the paragraph beginning “We close with some of the less important things Euler did”, the definition of the pair count and the last clause, on its conjectured lower bound.",
+        "prior_credit": "Paul Erdős gave a near-linear lower-bound conjecture for individual amicable numbers in 1955 and a pair-count formulation in his 1983 paper with Underwood Dudley. Carl Pomerance proved an upper bound for the count of individual amicable numbers in 1981. Richard K. Guy states the lower-bound conjecture for pairs with unequal members in B4."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every real $\\varepsilon>0$, does the inequality $A(x)>x^{1-\\varepsilon}$ hold for all sufficiently large real $x$?",
+          "title": "Near-linear lower bound for the amicable-pair count in Erdős Problem 830",
+          "value": "This makes the eventual lower bound precise for a count indexed by the larger member of each pair, with each pair counted once."
+        },
+        "zh": {
+          "statement": "对每个实数 $\\varepsilon>0$，是否对所有充分大的实数 $x$ 都有 $A(x)>x^{1-\\varepsilon}$？",
+          "title": "Erdős 第 830 题的亲和数对计数近线性下界猜想",
+          "value": "这个命题把以较大成员为上限、每组数对只计一次的计数下界写成明确的渐近条件。"
+        }
+      }
+    }
+  }
 }
